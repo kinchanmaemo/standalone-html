@@ -30,7 +30,7 @@
     "fs-extra": "2.0.0",
     "css-b64-images-no-limit": "0.2.4",
     "download": "5.0.3",
-    "html-minifier": "3.2.3"
+    "html-minifier": "5.0.1"
   },
   "preferGlobal": "true",
   "bin": {
